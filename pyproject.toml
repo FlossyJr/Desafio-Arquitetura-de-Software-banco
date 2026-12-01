@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bank-ledger"
+version = "1.0.0"
+description = "Serviço de razão (ledger) bancário em arquitetura em camadas"
+requires-python = ">=3.10"
+dependencies = ["Flask>=3.0,<4.0"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
